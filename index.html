@@ -142,121 +142,6 @@
         }
         .hero-banner i { font-size: 1.6rem; color: #b91c1c; }
 
-        /* ===== GIF SUPERMERCADO CENOURÃO ===== */
-        .cenourao-gif-section {
-            background: linear-gradient(135deg, #e65100, #ff8c00, #e65100);
-            background-size: 200% 200%;
-            animation: gradientShift 6s ease infinite;
-            padding: 1.8rem 1rem;
-            text-align: center;
-            border-top: 4px solid #FFD700;
-            border-bottom: 4px solid #FFD700;
-            box-shadow: inset 0 0 60px rgba(0, 0, 0, 0.25);
-            overflow: hidden;
-        }
-        @keyframes gradientShift {
-            0% { background-position: 0% 50%; }
-            50% { background-position: 100% 50%; }
-            100% { background-position: 0% 50%; }
-        }
-
-        .cenourao-gif-link {
-            display: inline-block;
-            line-height: 0;
-            border-radius: 20px;
-            overflow: hidden;
-            box-shadow:
-                0 12px 40px rgba(0, 0, 0, 0.5),
-                0 0 45px rgba(255, 215, 0, 0.55);
-            border: 4px solid #FFD700;
-            transition: transform 0.3s ease, box-shadow 0.3s ease;
-            animation: cenouraoPulse 2.6s ease-in-out infinite;
-            max-width: 100%;
-        }
-        @keyframes cenouraoPulse {
-            0%, 100% {
-                filter: brightness(1);
-                box-shadow: 0 12px 40px rgba(0, 0, 0, 0.5), 0 0 35px rgba(255, 215, 0, 0.4);
-            }
-            50% {
-                filter: brightness(1.08);
-                box-shadow: 0 16px 50px rgba(0, 0, 0, 0.6), 0 0 65px rgba(255, 215, 0, 0.9);
-            }
-        }
-        .cenourao-gif-link:hover {
-            transform: scale(1.03);
-            animation-play-state: paused;
-        }
-        .cenourao-gif-link:active { transform: scale(0.98); }
-
-        .cenourao-gif {
-            display: block;
-            width: 100%;
-            max-width: 900px;
-            height: auto;
-            border-radius: 16px;
-            background: #fff;
-        }
-
-        .cenourao-tagline {
-            margin-top: 1.1rem;
-            color: #fff;
-            font-family: 'Montserrat', sans-serif;
-            font-weight: 800;
-            font-size: 1.15rem;
-            letter-spacing: 1px;
-            text-shadow: 0 3px 10px rgba(0, 0, 0, 0.5);
-            display: inline-flex;
-            align-items: center;
-            gap: 0.6rem;
-            background: rgba(0, 0, 0, 0.35);
-            padding: 0.5rem 1.4rem;
-            border-radius: 60px;
-            border: 2px solid rgba(255, 215, 0, 0.6);
-        }
-        .cenourao-tagline i {
-            color: #FFD700;
-            animation: cenouraoBounce 1.4s ease-in-out infinite;
-        }
-        @keyframes cenouraoBounce {
-            0%, 100% { transform: translateY(0); }
-            50% { transform: translateY(-4px); }
-        }
-
-        @media (max-width: 680px) {
-            .cenourao-gif-section { padding: 1.2rem 0.6rem; }
-            .cenourao-gif-link { border-width: 3px; border-radius: 14px; }
-            .cenourao-tagline { font-size: 0.9rem; padding: 0.4rem 1rem; }
-        }
-
-        /* ===== LETREIRO PRETO ===== */
-        .pimenta-wrapper {
-            background: var(--gradient-cenourao);
-            text-align: center;
-            padding: 1rem 0.9rem;
-        }
-        .btn-pimenta {
-            display: inline-block;
-            background: black;
-            color: #ffdd44;
-            padding: 0.85rem 2.2rem;
-            border-radius: 60px;
-            font-weight: bold;
-            font-size: 1.2rem;
-            text-decoration: none;
-            transition: all 0.2s ease;
-            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
-            letter-spacing: 1px;
-            border: 2px solid #FFD700;
-        }
-        .btn-pimenta:hover {
-            transform: scale(1.03);
-            background: #1a1a1a;
-            color: #ffcc22;
-            box-shadow: 0 8px 22px black, 0 0 25px rgba(255, 215, 0, 0.6);
-        }
-        .btn-pimenta i { margin-right: 6px; }
-
         /* ===== HEADER ===== */
         .main-header {
             background: linear-gradient(145deg, var(--primary), var(--dark));
@@ -865,38 +750,6 @@
         <i class="fas fa-film"></i> TVVALENAREDE 25 ANOS — AGORA PRODUZ FILMES | "SEGREDO INVISÍVEL" EM DESTAQUE <i class="fas fa-ticket-alt"></i>
     </div>
 
-    <!-- ====== GIF SUPERMERCADO CENOURÃO (ACIMA DO LETREIRO) ====== -->
-    <section class="cenourao-gif-section" aria-label="Supermercado Cenourão — Compre Online">
-        <a
-            href="https://tvvalenarede.github.io/supermercadocenourao/"
-            class="cenourao-gif-link"
-            title="Supermercado Cenourão — Clique e compre online"
-            aria-label="Supermercado Cenourão — Compre Online"
-        >
-            <img
-                src="https://raw.githubusercontent.com/tvvalenarede/bonani3/main/cenourao-compre-online.gif"
-                alt="Supermercado Cenourão — Compre Online"
-                class="cenourao-gif"
-                loading="eager"
-                fetchpriority="high"
-            />
-        </a>
-        <div class="cenourao-tagline">
-            <i class="fas fa-shopping-cart"></i> SUPERMERCADO CENOURÃO — COMPRE ONLINE
-            <i class="fas fa-star"></i>
-        </div>
-    </section>
-
-    <!-- ====== LETREIRO PRETO — SUPERMERCADO CENOURÃO ====== -->
-    <div class="pimenta-wrapper">
-        <a
-            href="https://tvvalenarede.github.io/supermercadocenourao/"
-            class="btn-pimenta"
-        >
-            <i class="fas fa-shopping-cart"></i> Compre aqui online no Supermercado Cenourão
-        </a>
-    </div>
-
     <!-- ====== HEADER ====== -->
     <header class="main-header">
         <div class="header-container">
@@ -1149,7 +1002,7 @@
         <i class="fas fa-shopping-cart"></i> Supermercado Cenourão
     </a>
 
-    <!-- Botão flutuante esquerdo: CADASTRO (antes era JECS) -->
+    <!-- Botão flutuante esquerdo: CADASTRO -->
     <a href="https://tvvalenarede.github.io/cadastro/" class="fixed-left" title="Cadastro TVVALENAREDE">
         <i class="fas fa-user-plus"></i> CADASTRO
     </a>
